@@ -116,17 +116,3 @@ ExpenseTracker/
 ![Chart](screenshots/chart.png)
 
 
-
-
-## 👩‍💻 Author
-
-**Shivani Kantak**
-
-Java Full Stack Developer (Fresher)
-  
-📧 Email: shivanikantak10@gmail.com
-
-🔗 GitHub: https://github.com/shivani432
-
-🔗 www.linkedin.com/in/shivani-d-kantak
-
